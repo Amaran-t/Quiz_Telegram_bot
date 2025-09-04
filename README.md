@@ -7,4 +7,5 @@
 - `/stats` — статистика игроков и последний результат
 
 ## Где найти бота
-Имя бота: @youquiz_founder_academy_bot
+Имя бота: @quiz_founder_academy_bot
+
